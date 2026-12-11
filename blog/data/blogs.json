@@ -42,5 +42,16 @@
     "mediumUrl": "https://medium.com/@shaifsec/php2shell-ai-uncovers-critical-rce-vulnerabilities-affecting-70-of-the-internet-aaf4e04d8008",
     "excerpt": "Two critical vulnerabilities. A CVSS score of 9.2. Potential exposure on a massive scale. The cybersecurity community is facing a serious warning with PHP2Shell, the collective name for two critical memory-safety vulnerabilities in PHP’s core engine. ",
     "content": ""
+  },
+  {
+    "id": "60-essential-linux-commands",
+    "title": "60 Essential Linux Commands Every Cybersecurity Beginner Should Know",
+    "category": "Linux",
+    "date": "2026-12-11",
+    "author": "Shaif Ali",
+    "thumbnail": "images/thumbnails/linux-commands.png",
+    "mediumUrl": "https://shaifsec.medium.com/60-essential-linux-commands-every-cybersecurity-beginner-should-know-fdbaf832232f",
+    "excerpt": "Linux is essential across SOC analysis, VAPT, penetration testing, digital forensics, and application security. Learn 60 practical commands for navigation, file management, networking, monitoring, permissions, log analysis, and incident investigation.",
+    "content": ""
   }
 ]
